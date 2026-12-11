@@ -6,6 +6,16 @@ All notable changes to Try patina for Windows are documented here. The format fo
 
 ## [Unreleased]
 
+## [0.0.11] - 2026-12-11
+
+### Changed
+
+- On Windows on Arm, Try patina says where patina comes from there: its arm64 image,
+  installed beside Windows on a Snapdragon X Elite laptop or a ThinkPad X13s. It only
+  said that it cannot run (patina's ARM test round of December 2026).
+
+## [0.0.10] - 2026-11-16
+
 ### Added
 
 - A start page opens before patina starts, once it is installed: it starts patina by
@@ -15,12 +25,6 @@ All notable changes to Try patina for Windows are documented here. The format fo
   and only once patina ran, which took a start and most of a minute.
 - "This PC's own processor (experimental)" on the start page gives patina the host's
   processor as `TRY_PATINA_CPU=host` does, without a variable in Windows' environment.
-
-### Changed
-
-- On Windows on Arm, Try patina says where patina comes from there: its arm64 image,
-  installed beside Windows on a Snapdragon X Elite laptop or a ThinkPad X13s. It only
-  said that it cannot run (patina's ARM test round of December 2026).
 
 ## [0.0.9] - 2026-11-15
 
@@ -221,7 +225,9 @@ The first alpha, for testers with a Windows PC.
 - An icon in the notification area: shut patina down, turn it off, open the data
   folder, install patina again, remove it, and a note when a newer launcher is out.
 
-[Unreleased]: https://github.com/patina-os/win-emulator/compare/v0.0.9...HEAD
+[Unreleased]: https://github.com/patina-os/win-emulator/compare/v0.0.11...HEAD
+[0.0.11]: https://github.com/patina-os/win-emulator/releases/tag/v0.0.11
+[0.0.10]: https://github.com/patina-os/win-emulator/releases/tag/v0.0.10
 [0.0.9]: https://github.com/patina-os/win-emulator/releases/tag/v0.0.9
 [0.0.8]: https://github.com/patina-os/win-emulator/releases/tag/v0.0.8
 [0.0.7]: https://github.com/patina-os/win-emulator/releases/tag/v0.0.7
