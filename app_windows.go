@@ -363,7 +363,8 @@ func (a *app) wipe() error {
 // the setup it also offers to update a QEMU too old to share the clipboard.
 func (a *app) prepare(setup bool) error {
 	if armHost() {
-		return errors.New("Try patina needs an x86_64 PC: Windows on ARM cannot run patina's x86_64 image in its hypervisor yet")
+		return errors.New("Try patina needs an x86_64 PC for now. On an Arm laptop (Snapdragon X Elite, ThinkPad X13s), " +
+			"patina's arm64 image installs beside Windows: patina-arm64.hybrid.iso, from patina's releases on GitHub")
 	}
 	if !hypervisorPresent() {
 		err := zenity.Question("The Windows Hypervisor Platform is off, so patina would run very slowly.\n\n"+

@@ -16,6 +16,12 @@ All notable changes to Try patina for Windows are documented here. The format fo
 - "This PC's own processor (experimental)" on the start page gives patina the host's
   processor as `TRY_PATINA_CPU=host` does, without a variable in Windows' environment.
 
+### Changed
+
+- On Windows on Arm, Try patina says where patina comes from there: its arm64 image,
+  installed beside Windows on a Snapdragon X Elite laptop or a ThinkPad X13s. It only
+  said that it cannot run (patina's ARM test round of December 2026).
+
 ## [0.0.9] - 2026-11-15
 
 Faster on stock QEMU, and the setup says that patina is slower here than on a PC.
